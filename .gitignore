@@ -30,5 +30,10 @@ xcuserdata
 Pods/
 Carthage/Build
 
+## SwiftPM
+.build/
+.swiftpm/
+Package.resolved
+
 ## AppCode
 .idea/

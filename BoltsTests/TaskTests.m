@@ -10,7 +10,11 @@
 
 @import XCTest;
 
+#if __has_include(<Bolts/Bolts.h>)
 #import <Bolts/Bolts.h>
+#else
+@import Bolts;
+#endif
 
 @interface TaskTests : XCTestCase
 @end

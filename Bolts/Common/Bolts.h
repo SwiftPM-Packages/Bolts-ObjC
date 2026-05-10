@@ -8,13 +8,17 @@
  *
  */
 
-#import <Bolts/BFCancellationToken.h>
-#import <Bolts/BFCancellationTokenRegistration.h>
-#import <Bolts/BFCancellationTokenSource.h>
-#import <Bolts/BFExecutor.h>
-#import <Bolts/BFGeneric.h>
-#import <Bolts/BFTask.h>
-#import <Bolts/BFTaskCompletionSource.h>
+// Quoted imports resolve across every build system we target:
+// CocoaPods (static + use_frameworks!), Xcode framework targets
+// (header search paths cover the source dir and the framework's
+// Headers/), and SwiftPM (publicHeadersPath on -I).
+#import "BFCancellationToken.h"
+#import "BFCancellationTokenRegistration.h"
+#import "BFCancellationTokenSource.h"
+#import "BFExecutor.h"
+#import "BFGeneric.h"
+#import "BFTask.h"
+#import "BFTaskCompletionSource.h"
 
 #if __has_include(<Bolts/BFAppLink.h>) && TARGET_OS_IPHONE && !TARGET_OS_WATCH && !TARGET_OS_TV
 #import <Bolts/BFAppLink.h>
